@@ -1,0 +1,14 @@
+{
+  "name": "usage-panel",
+  "version": "0.2.0",
+  "description": "An always-open pane with live context, rate-limit and cost usage",
+  "types": "./types/index.d.ts",
+  "userConfig": {
+    "showPane": {
+      "type": "boolean",
+      "title": "Show usage pane",
+      "description": "On: the Usage pane opens in every session. Off: it stays closed until you type /usage-panel.",
+      "default": true
+    }
+  }
+}
