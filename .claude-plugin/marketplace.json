@@ -64,6 +64,16 @@
       "source": "./plugins/usage-panel",
       "description": "An always-open pane with live context, rate-limit and cost usage",
       "version": "0.2.0"
+    },
+    {
+      "name": "hyperframes",
+      "source": {
+        "source": "github",
+        "repo": "heygen-com/hyperframes",
+        "ref": "v0.10.43"
+      },
+      "description": "HeyGen's HyperFrames video skills (Apache-2.0, pulled from heygen-com/hyperframes, pinned to v0.10.43): write HTML, render video. Compositions, captions, overlays, ~450 registry blocks, media and voiceover, reverse-a-video, style sampling, Figma, slideshows and Remotion ports. Skills run the hyperframes CLI via npx and need Node and Chrome",
+      "version": "0.10.43"
     }
   ]
 }

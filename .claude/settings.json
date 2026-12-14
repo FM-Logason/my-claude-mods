@@ -1,0 +1,10 @@
+{
+  "extraKnownMarketplaces": {
+    "my-claude-mods": {
+      "source": { "source": "github", "repo": "FM-Logason/my-claude-mods" }
+    }
+  },
+  "enabledPlugins": {
+    "hyperframes@my-claude-mods": true
+  }
+}
